@@ -1,0 +1,13 @@
+
+langchain
+langchain-community
+pandas
+sqlite-utils
+python-dotenv
+ollama
+scikit-learn
+fastapi
+uvicorn
+streamlit
+faiss-cpu
+sentence-transformers
